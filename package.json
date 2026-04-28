@@ -1,0 +1,11 @@
+{
+  "name": "lna-server",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Local server for testing browser Local Network Access (LNA) enforcement",
+  "main": "lna-server.js",
+  "scripts": {
+    "start": "node lna-server.js",
+    "start:allow": "node lna-server.js --allow-lna"
+  }
+}
